@@ -23,12 +23,16 @@ Notes: Our belief of which cards they have should be, to an extent, conditioned 
 - [x] Train PPO v3 using self-play in YGO-Bench (2,000 games just in case benchmark)
 - [x] Evaluate PPO v3 against Random and PPO v2
 - [ ] Research belief modeling in imperfect-information games
-  - [ ] Read ReBeL, Student of Games, and DeepStack
-  - [ ] Investigate observation-conditioned vs. belief-conditioned planning
+  - [ ] Read Papers on the topic
+        -
+        -
+        -
   - [ ] Study Bayesian belief updates and learned belief models
+  - [ ] Learn how belief is modeled.
 - [ ] Design initial hidden-information experiments
   - [ ] Start with Leduc Poker
   - [ ] Compare observation-only, Bayesian, and learned-belief agents
   - [ ] Define metrics: belief accuracy, calibration, and win rate
+  
 - [ ] Investigate how belief modeling could extend to Liar's Dice, Goofspiel, and YGO-Bench
 - [ ] Prepare research findings and a proposed experiment for the next meeting
