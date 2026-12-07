@@ -19,9 +19,9 @@
 ## December
 
 ### Weekly meeting 02/12/2026 - 09/12/2026
-- [x] Train PPO v3 using self-play in YGO-Bench (2,000 games)
+Notes: Our belief of which cards they have should be, to an extent, conditioned on how good they play (Their strategy / Oponent modeling).
+- [x] Train PPO v3 using self-play in YGO-Bench (2,000 games just in case benchmark)
 - [x] Evaluate PPO v3 against Random and PPO v2
-- [x] Update thesis GitHub repository
 - [ ] Research belief modeling in imperfect-information games
   - [ ] Read ReBeL, Student of Games, and DeepStack
   - [ ] Investigate observation-conditioned vs. belief-conditioned planning
