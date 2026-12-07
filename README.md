@@ -24,7 +24,8 @@
 - [x] Train PPO v3 using self-play in YGO-Bench (2,000 games just in case benchmark)
 - [x] Evaluate PPO v3 against Random and PPO v2
 - [ ] Research belief modeling in imperfect-information games
-  - [ ] Read Papers on the topic. 
+  - [x] Read Papers on the topic
+    - [x] (Modeling Uncertainty: Constraint-Based Belief States in Imperfect-Information Games)[https://arxiv.org/abs/2507.19263]
   - [ ] Study Bayesian belief updates and learned belief models.
   - [ ] Learn how belief is modeled and implemented.
 - [ ] Design initial hidden-information experiments
