@@ -33,4 +33,3 @@ Notes: Our belief of which cards they have should be, to an extent, conditioned 
 - [ ] Results:
 sadasdasdasds
 - [ ] Investigate how belief modeling could extend to Liar's Dice, Goofspiel, and YGO-Bench
-- [ ] Prepare research findings and a proposed experiment for the next meeting
