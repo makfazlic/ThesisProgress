@@ -29,6 +29,8 @@
     - [ ] [Combining Deep Reinforcement Learning and Search for Imperfect-Information Games](https://arxiv.org/abs/2007.13544)
     - [ ] [Student of Games: A unified learning algorithm for both perfect and imperfect information games](https://arxiv.org/abs/2112.03178)
     - [ ] [Learned Belief Search: Efficiently Improving Policies in Partially Observable Settings](https://arxiv.org/abs/2106.09086)
+    - [ ] For Mirrorforce [Scalable decision-making for games of
+imperfect information](https://www.nature.com/articles/s41586-026-11036-y)
   - [ ] Study Bayesian belief updates and learned belief models.
   - [ ] Learn how belief is modeled and implemented.
 - [ ] Design initial hidden-information experiments
