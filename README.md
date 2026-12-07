@@ -24,9 +24,9 @@ Notes: Our belief of which cards they have should be, to an extent, conditioned 
 - [x] Evaluate PPO v3 against Random and PPO v2
 - [ ] Research belief modeling in imperfect-information games
   - [ ] Read Papers on the topic
-        -
-        -
-        -
+        - None
+        - None
+        - None
   - [ ] Study Bayesian belief updates and learned belief models
   - [ ] Learn how belief is modeled.
 - [ ] Design initial hidden-information experiments
