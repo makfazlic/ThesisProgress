@@ -19,7 +19,8 @@
 ## December
 
 ### Weekly meeting 02/12/2026 - 09/12/2026
-Notes: Our belief of which cards they have should be, to an extent, conditioned on how good they play (Their strategy / Oponent modeling).
+> [!Note]
+> Our belief of which cards they have should be, to an extent, conditioned on how good they play (Their strategy / Oponent modeling).
 - [x] Train PPO v3 using self-play in YGO-Bench (2,000 games just in case benchmark)
 - [x] Evaluate PPO v3 against Random and PPO v2
 - [ ] Research belief modeling in imperfect-information games
