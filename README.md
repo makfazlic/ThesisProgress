@@ -25,7 +25,7 @@ Notes: Our belief of which cards they have should be, to an extent, conditioned 
 - [ ] Research belief modeling in imperfect-information games
   - [ ] Read Papers on the topic. 
   - [ ] Study Bayesian belief updates and learned belief models.
-  - [ ] Learn how belief is modeled.
+  - [ ] Learn how belief is modeled and implemented.
 - [ ] Design initial hidden-information experiments
   - [ ] Start with Leduc Poker
   - [ ] Compare observation-only, Bayesian, and learned-belief agents
