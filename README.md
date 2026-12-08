@@ -32,7 +32,6 @@
     - [x] [Learned Belief Search: Efficiently Improving Policies in Partially Observable Settings](https://arxiv.org/abs/2106.09086)
     - [x] For Mirrorforce [Scalable decision-making for games of imperfect information](https://www.nature.com/articles/s41586-026-11036-y)
     - [x] [Value-Directed Sampling Methods for POMDPs](https://research.google/pubs/value-directed-sampling-methods-for-pomdps-2)
-imperfect information](https://www.nature.com/articles/s41586-026-11036-y)
   - [ ] Study Bayesian belief updates and learned belief models.
   - [ ] Learn how belief is modeled and implemented.
 - [ ] Design initial hidden-information experiments
