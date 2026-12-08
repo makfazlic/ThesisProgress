@@ -39,6 +39,7 @@ Most promising approach: Neural belief search (Ataraxos-style Magnetic Mirror De
   - [x] Study Bayesian belief updates and learned belief models.
   - [x] Learn how belief is modeled and implemented.
 - [ ] Research Planners for imperfect-information games/TCGS
+      
 | Planner | Description | Research / Application |
 |---|---|---|
 | PIMC | Sample hidden states, search independently, aggregate results. | Magic, LOCM |
