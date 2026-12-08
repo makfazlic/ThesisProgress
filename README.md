@@ -1,13 +1,13 @@
 # ThesisProgress
 ## End-June
-- [ ] Reach out to External Professors
+- [x] Reach out to External Professors
 
 ## July
-- [ ] Confirmation of all ECTS credits
-- [ ] Verbal Agreement with External Professor
-- [ ] Reach out to Internal Professors
-- [ ] Verbal Agreement with Internal Professor
-- [ ] Green Light from ETHZ Studiensekretariat INFK
+- [x] Confirmation of all ECTS credits
+- [x] Verbal Agreement with External Professor
+- [x] Reach out to Internal Professors
+- [x] Verbal Agreement with Internal Professor
+- [x] Green Light from ETHZ Studiensekretariat INFK
 ## August
 
 ## September
@@ -38,10 +38,5 @@ Most promising approach: Neural belief search (Ataraxos-style Magnetic Mirror De
     - [x] [Value-Directed Sampling Methods for POMDPs](https://research.google/pubs/value-directed-sampling-methods-for-pomdps-2)
   - [x] Study Bayesian belief updates and learned belief models.
   - [x] Learn how belief is modeled and implemented.
-- [ ] Design initial hidden-information experiments
-  - [ ] Start with Leduc Poker
-  - [ ] Compare observation-only, Bayesian, and learned-belief agents
-  - [ ] Define metrics: belief accuracy, calibration, and win rate
-- [ ] Results:
-sadasdasdasds
-- [ ] Investigate how belief modeling could extend to Liar's Dice, Goofspiel, and YGO-Bench
+- [ ] Research Planners for imperfect-information games/TCGS
+
