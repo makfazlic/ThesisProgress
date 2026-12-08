@@ -34,7 +34,7 @@
     - [x] For Mirrorforce [Scalable decision-making for games of imperfect information](https://www.nature.com/articles/s41586-026-11036-y)
     - [x] [Value-Directed Sampling Methods for POMDPs](https://research.google/pubs/value-directed-sampling-methods-for-pomdps-2)
   - [x] Study Bayesian belief updates and learned belief models.
-  - [ ] Learn how belief is modeled and implemented.
+  - [x] Learn how belief is modeled and implemented.
 - [ ] Design initial hidden-information experiments
   - [ ] Start with Leduc Poker
   - [ ] Compare observation-only, Bayesian, and learned-belief agents
