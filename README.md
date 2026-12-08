@@ -39,4 +39,23 @@ Most promising approach: Neural belief search (Ataraxos-style Magnetic Mirror De
   - [x] Study Bayesian belief updates and learned belief models.
   - [x] Learn how belief is modeled and implemented.
 - [ ] Research Planners for imperfect-information games/TCGS
+| Planner | Description | Research / Application |
+|---|---|---|
+| PIMC | Sample hidden states, search independently, aggregate results. | Magic, LOCM |
+| MCTS | Explore promising action sequences through simulations. | Hearthstone, Magic |
+| ISMCTS | Perform MCTS over information sets. | Imperfect-information games |
+| Beam Search | Retain the best K action sequences at each depth. | LOCM |
+| Minimax / Alpha-Beta | Search against an adversarial opponent. | Determinized games |
+| Expectimax | Search while accounting for probabilistic outcomes. | Stochastic games |
+| RHEA | Optimize action sequences using evolutionary algorithms. | Hearthstone |
+| PDDL | Plan using explicit rules, preconditions and goals. | Magic (ENHSP) |
+| CFR / MCCFR | Minimize counterfactual regret across information sets. | Poker |
+| Continual Re-solving | Recompute a local strategy at each decision. | DeepStack, Libratus |
+| Public Belief Search | Search over both players' possible private information. | ReBeL |
+| Growing-Tree CFR | Progressively expand and solve the game tree. | Student of Games |
+| POMCP | Combine particle beliefs with MCTS. | POMDPs |
+| DESPOT | Search over sampled future scenarios. | POMDPs |
+| PBVI / SARSOP | Approximate value functions over representative beliefs. | POMDPs |
+| Learned Belief Search | Sample learned beliefs and perform policy-guided rollouts. | Hanabi |
+| Neural Rollout Search + MMD | Estimate action values through neural rollouts and improve the policy using Magnetic Mirror Descent. | Ataraxos, MirrorForce (experimental) |
 
