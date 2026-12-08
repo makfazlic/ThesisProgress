@@ -54,5 +54,7 @@ Most promising approach: Neural belief search (Ataraxos-style Magnetic Mirror De
   - [x] Find deck lists "relatively homogeneous" so we don't have many outliers.
   - [x] Train a simple model randomly selecting decks and using full information
   - [x] Train a simple model randomly selecting decks and using only private information
-     
+  - [ ] Run them against each other to see how much information helps
+        
+Problem: Compute power, too slow, random gameplay in both. Is it worth to train PPO
 Problem: Random model, no insight in cards in hand. Simply based on cards drawn independent of gameplay.
