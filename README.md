@@ -22,6 +22,7 @@
 > [!Note]
 > Our belief of which cards they have should be, to an extent, conditioned on how good they play (Their strategy / Oponent modeling).
 > Perhaps we could have a metric of how high impact a card is and sample it more or place more weight on it. Risk-aware planning. Allocate sampling resources toward strategically important hidden states.
+> How can we allocate limited computational resources toward hidden information that matters most for our decisions?
 - [x] Train PPO v3 using self-play in YGO-Bench (2,000 games just in case benchmark)
 - [x] Evaluate PPO v3 against Random and PPO v2
 - [x] Research belief modeling in imperfect-information games
