@@ -55,5 +55,6 @@ Most promising approach: Neural belief search (Ataraxos-style Magnetic Mirror De
   - [x] Train a simple model randomly selecting decks and using full information
   - [x] Train a simple model randomly selecting decks and using only private information
   - [x] Run them against each other to see how much information helps
-  - 100/100 | Visible 44 (44.0%) | Full 56 (56.0%) | Draws 0 | Unfinished 0 | Invalid 0 (Not to be taken very seriously)     
+  - 100/100 | Visible 44 (44.0%) | Full 56 (56.0%) | Draws 0 | Unfinished 0 | Invalid 0 (Not to be taken very seriously)
+
 Problem: Compute power, too slow, random gameplay in both. Is it worth to train PPO just for this. Second problem: Random model, no insight in cards in hand. Simply based on cards drawn independent of gameplay.
