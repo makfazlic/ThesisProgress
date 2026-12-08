@@ -52,5 +52,7 @@ Most promising approach: Neural belief search (Ataraxos-style Magnetic Mirror De
 - [ ] Prototype with Yugioh basic belief implementation
   - [x] Find good format that is supported by YGO-Bench (Goat).
   - [x] Find deck lists "relatively homogeneous" so we don't have many outliers.
-  - [ ] Train a simple model randomly selecting decks and using full information
-  - [ ] Train a simple model randomly selecting decks and using only private information
+  - [x] Train a simple model randomly selecting decks and using full information
+  - [x] Train a simple model randomly selecting decks and using only private information
+     
+Problem: Random model, no insight in cards in hand. Simply based on cards drawn independent of gameplay.
