@@ -38,7 +38,7 @@ Most promising approach: Neural belief search (Ataraxos-style Magnetic Mirror De
     - [x] [Value-Directed Sampling Methods for POMDPs](https://research.google/pubs/value-directed-sampling-methods-for-pomdps-2)
   - [x] Study Bayesian belief updates and learned belief models.
   - [x] Learn how belief is modeled and implemented.
-- [ ] Research Planners for imperfect-information games/TCGS
+- [x] Research Planners for imperfect-information games/TCGS
       
 | Planner | Description | Related research |
 |---|---|---|
