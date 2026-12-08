@@ -49,11 +49,11 @@ Most promising approach: Neural belief search (Ataraxos-style Magnetic Mirror De
 | Learned Belief Search | Sample hidden states from a learned belief model and evaluate actions through rollouts. | LBS (2021) |
 | Neural Rollout Search + MMD | Use policy-guided rollouts and value estimates to improve the current policy. | Ataraxos (2026), MirrorForce |
 
-- [ ] Prototype with Yugioh basic belief implementation
+- [x] Prototype with Yugioh basic belief implementation
   - [x] Find good format that is supported by YGO-Bench (Goat).
   - [x] Find deck lists "relatively homogeneous" so we don't have many outliers.
   - [x] Train a simple model randomly selecting decks and using full information
   - [x] Train a simple model randomly selecting decks and using only private information
-  - [ ] Run them against each other to see how much information helps
-        
+  - [x] Run them against each other to see how much information helps
+  - 100/100 | Visible 44 (44.0%) | Full 56 (56.0%) | Draws 0 | Unfinished 0 | Invalid 0 (Not to be taken very seriously)     
 Problem: Compute power, too slow, random gameplay in both. Is it worth to train PPO just for this. Second problem: Random model, no insight in cards in hand. Simply based on cards drawn independent of gameplay.
