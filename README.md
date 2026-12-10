@@ -60,7 +60,7 @@ Most promising approach: Neural belief search (Ataraxos-style Magnetic Mirror De
 
 Problem: Compute power, too slow, random gameplay in both. Is it worth to train PPO just for this. Second problem: Random model, no insight in cards in hand. Simply based on cards drawn independent of gameplay.
 
+Potential research question: How does increasing game complexity and hidden-state uncertainty affect the effectiveness and scalability of belief-based planning? Using an Ataraxos-inspired architecture, we aim to identify the computational limits of belief-based planning across different games, card pool sizes, and formats.
+
 ### Weekly meeting 09/12/2026 - 16/12/2026
 start implement eatraxios mmd. github ready for nextwing with mmd implemented and we start comparing
-
-Potential research question: How does increasing game complexity and hidden-state uncertainty affect the effectiveness and scalability of belief-based planning? Using an Ataraxos-inspired architecture, we aim to identify the computational limits of belief-based planning across different games, card pool sizes, and formats.
