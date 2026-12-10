@@ -36,6 +36,7 @@ Most promising approach: Neural belief search (Ataraxos-style Magnetic Mirror De
     - [x] [Learned Belief Search: Efficiently Improving Policies in Partially Observable Settings](https://arxiv.org/abs/2106.09086)
     - [x] For Mirrorforce [Scalable decision-making for games of imperfect information](https://www.nature.com/articles/s41586-026-11036-y)
     - [x] [Value-Directed Sampling Methods for POMDPs](https://research.google/pubs/value-directed-sampling-methods-for-pomdps-2)
+    - [x] [Unsound Search with Policy and Value Networks in Legends of Code and Magic](https://arxiv.org/abs/2609.06816)
   - [x] Study Bayesian belief updates and learned belief models.
   - [x] Learn how belief is modeled and implemented.
 - [x] Research Planners for imperfect-information games/TCGS
