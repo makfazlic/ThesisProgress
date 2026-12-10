@@ -60,4 +60,4 @@ Most promising approach: Neural belief search (Ataraxos-style Magnetic Mirror De
 
 Problem: Compute power, too slow, random gameplay in both. Is it worth to train PPO just for this. Second problem: Random model, no insight in cards in hand. Simply based on cards drawn independent of gameplay.
 
-Research question: How does increasing game complexity and hidden-state uncertainty affect the effectiveness and scalability of belief-based planning? Using an Ataraxos-inspired architecture, we aim to identify the computational limits of belief-based planning across different games, card pool sizes, and formats.
+Potential research question: How does increasing game complexity and hidden-state uncertainty affect the effectiveness and scalability of belief-based planning? Using an Ataraxos-inspired architecture, we aim to identify the computational limits of belief-based planning across different games, card pool sizes, and formats.
