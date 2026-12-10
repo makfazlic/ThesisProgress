@@ -59,3 +59,5 @@ Most promising approach: Neural belief search (Ataraxos-style Magnetic Mirror De
   - 100/100 | Visible 44 (44.0%) | Full 56 (56.0%) | Draws 0 | Unfinished 0 | Invalid 0 (Not to be taken very seriously)
 
 Problem: Compute power, too slow, random gameplay in both. Is it worth to train PPO just for this. Second problem: Random model, no insight in cards in hand. Simply based on cards drawn independent of gameplay.
+
+Research question: How does increasing game complexity and hidden-state uncertainty affect the effectiveness and scalability of belief-based planning? Using an Ataraxos-inspired architecture, we aim to identify the computational limits of belief-based planning across different games, card pool sizes, and formats.
