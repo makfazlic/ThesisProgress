@@ -65,6 +65,7 @@ Potential research question: How does increasing game complexity and hidden-stat
 ### Weekly meeting 09/12/2026 - 16/12/2026
 - [ ] Study https://www.nature.com/articles/s41586-026-11036-y
 - [ ] Study https://github.com/tommy85/MirrorForce
+- [ ] Study https://github.com/erwinmsmith/YGO-Bench
 - [ ] Setup a Github to start development 
 - [ ] Add a YGO environement to train on (afterwards other simpler games)
 - [ ] Implement simple self-play
