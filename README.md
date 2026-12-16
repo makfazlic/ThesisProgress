@@ -73,6 +73,8 @@ Potential research question: How does increasing game complexity and hidden-stat
 - [x] Compare
 <img width="893" height="149" alt="image" src="https://github.com/user-attachments/assets/1c626142-8b88-47c5-9318-a549237ccf82" />
 <img width="889" height="141" alt="image" src="https://github.com/user-attachments/assets/7877f3d2-4c17-4016-87cc-185b229aacd2" />
-- [ ] Push to repo 
-- PPO: faster initial learning.
-- MMD: stronger later performance and better retention of playing strength.
+- [x] Push to repo https://github.com/makfazlic/Imperfect-Info-Ataraxos-Memento/tree/main
+
+> [!Note]
+> PPO: faster initial learning.
+> MMD: stronger later performance and better retention of playing strength.
