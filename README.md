@@ -69,5 +69,9 @@ Potential research question: How does increasing game complexity and hidden-stat
 - [ ] Setup a Github to start development 
 - [ ] Add a YGO environement to train on (afterwards other simpler games)
 - [ ] Implement simple self-play
-- [ ] 
+  - [ ] Random Agent
+  - [ ] Encoder
+     
+- PPO: faster initial learning.
+- MMD: stronger later performance and better retention of playing strength.
 start implement eatraxios mmd. github ready for nextwing with mmd implemented and we start comparing
