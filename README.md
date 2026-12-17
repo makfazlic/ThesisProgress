@@ -80,4 +80,24 @@ Potential research question: How does increasing game complexity and hidden-stat
 > MMD: stronger later performance and better retention of playing strength.
 
 ### Weekly meeting 17/12/2026 - 24/12/2026
+Experimentation: How does the choice and adaptation of the magnet policy affect learning efficiency, stability and exploitability in imperfect-information games?
+
+- [ ] Analyze action probability distributions across all PPO and MMD checkpoints
+  - [ ] Compare policies on identical game states
+  - [ ] Analyze entropy, KL divergence and action preferences
+  - [ ] Investigate changes in policy and playing style throughout training
+- [ ] Repeat experiments with multiple random seeds
+- [ ] Research adaptive and learnable magnet policies (ρ)
+  - [ ] Study moving magnets in the original MMD paper (Appendix H.5)
+  - [ ] Study Configurable Mirror Descent (ICML 2024)
+  - [ ] Investigate how to learn ρ instead of using a uniform distribution
+- [ ] Extend the experimental framework to other games using OpenSpiel
+  - [ ] Kuhn Poker
+  - [ ] Leduc Poker
+  - [ ] Liar's Dice
+  - [ ] Ludo
+- [ ] Compare PPO and MMD across different games
+- [ ] Evaluate exploitability, convergence and learning stability
+- [ ] Identify potential weaknesses of MMD that could motivate a novel research contribution
+
 
