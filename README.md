@@ -78,3 +78,6 @@ Potential research question: How does increasing game complexity and hidden-stat
 > [!Note]
 > PPO: faster initial learning.
 > MMD: stronger later performance and better retention of playing strength.
+
+### Weekly meeting 17/12/2026 - 24/12/2026
+
