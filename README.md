@@ -92,10 +92,9 @@ Experimentation: How does the choice and adaptation of the magnet policy affect 
   - [ ] Study Configurable Mirror Descent (ICML 2024)
   - [ ] Investigate how to learn ρ instead of using a uniform distribution
 - [ ] Extend the experimental framework to other games using OpenSpiel
-  - [ ] Kuhn Poker
   - [ ] Leduc Poker
   - [ ] Liar's Dice
-  - [ ] Ludo
+  - [ ] GoofSpiel
 - [ ] Compare PPO and MMD across different games
 - [ ] Evaluate exploitability, convergence and learning stability
 - [ ] Identify potential weaknesses of MMD that could motivate a novel research contribution
