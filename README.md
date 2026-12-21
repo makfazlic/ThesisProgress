@@ -104,7 +104,7 @@ Experimentation: How does the choice and adaptation of the magnet policy affect 
   >
   > Populates `encoded`, `action_index`, `old_logits` and `value`.
   - [ ] Leduc Poker
-  - [ ] Liar's Dice
+  - [x] Liar's Dice
   - [ ] GoofSpiel
 - [ ] Compare PPO and MMD across different games
 - [ ] Evaluate exploitability, convergence and learning stability
