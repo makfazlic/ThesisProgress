@@ -110,6 +110,13 @@ Experimentation: How does the choice and adaptation of the magnet policy affect 
     - **encoder.py** converts OpenSpiel's already encoded information state and legal actions into PyTorch tensors.
 
       Returns `info` (float32) and `legal` (long). No additional feature engineering or compression is performed.
+       
+
+    - **model.py** defines an Actor-Critic neural network with two shared hidden layers of 128 neurons each and ReLU activations.
+
+      The actor outputs logits for legal actions, while the critic estimates the expected payoff using a linear output layer.
+
+      Returns `logits` and `value`.
 - [ ] Compare PPO and MMD across different games
 - [ ] Evaluate exploitability, convergence and learning stability
 - [ ] Identify potential weaknesses of MMD that could motivate a novel research contribution
