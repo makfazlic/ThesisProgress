@@ -117,6 +117,14 @@ Experimentation: How does the choice and adaptation of the magnet policy affect 
       The actor outputs logits for legal actions, while the critic estimates the expected payoff using a linear output layer.
 
       Returns `logits` and `value`.
+       
+    - **ppo.py** implements Proximal Policy Optimization (PPO), updating the actor and critic using experience collected in the rollout buffer.
+
+      $$L = -\min(r_t A_t, \mathrm{clip}(r_t, 1-\epsilon, 1+\epsilon)A_t) + c_v(V_t-G_t)^2 - c_eH(\pi)$$
+
+      $$r_t = \frac{\pi_\theta(a_t \mid I_t)}{\pi_{\mathrm{old}}(a_t \mid I_t)}$$
+
+      Performs advantage normalization, minibatch optimization, backpropagation and gradient clipping. Updates network parameters using Adam and returns training metrics, including policy loss, value loss, entropy and KL divergence.
 - [ ] Compare PPO and MMD across different games
 - [ ] Evaluate exploitability, convergence and learning stability
 - [ ] Identify potential weaknesses of MMD that could motivate a novel research contribution
