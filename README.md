@@ -107,6 +107,9 @@ Experimentation: How does the choice and adaptation of the magnet policy affect 
     $$a_t \sim \pi_\theta(\cdot \mid I_t)$$
     
     Populates `encoded`, `action_index`, `old_logits` and `value`.
+    - [ ] **encoder.py** converts OpenSpiel's already encoded information state and legal actions into PyTorch tensors.
+
+      Returns `info` (float32) and `legal` (long). No additional feature engineering or compression is performed.
 - [ ] Compare PPO and MMD across different games
 - [ ] Evaluate exploitability, convergence and learning stability
 - [ ] Identify potential weaknesses of MMD that could motivate a novel research contribution
