@@ -97,16 +97,16 @@ Experimentation: How does the choice and adaptation of the magnet policy affect 
   - [ ] Goofspiel
   - [ ] Files implemented for all games
     - **buffer.py** stores player decisions and computes advantages using Generalized Advantage Estimation (GAE).
-    
-    $$A_t = r_t + V_{t+1} - V_t + \lambda A_{t+1}$$
-    
-    Populates `advantage` and `return_`.
+      
+      $$A_t = r_t + V_{t+1} - V_t + \lambda A_{t+1}$$
+      
+      Populates `advantage` and `return_`.
     
     - **environment.py** simulates self-play, handles chance events and samples actions from the policy.
-    
-    $$a_t \sim \pi_\theta(\cdot \mid I_t)$$
-    
-    Populates `encoded`, `action_index`, `old_logits` and `value`.
+      
+      $$a_t \sim \pi_\theta(\cdot \mid I_t)$$
+      
+      Populates `encoded`, `action_index`, `old_logits` and `value`.
     - **encoder.py** converts OpenSpiel's already encoded information state and legal actions into PyTorch tensors.
 
       Returns `info` (float32) and `legal` (long). No additional feature engineering or compression is performed.
