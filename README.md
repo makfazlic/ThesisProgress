@@ -93,28 +93,28 @@ Experimentation: How does the choice and adaptation of the magnet policy affect 
   - [ ] Investigate how to learn ρ instead of using a uniform distribution
 - [ ] Extend the experimental framework to other games using OpenSpiel
   - [ ] Leduc Poker
-  - [x] Liar's Dice
-  - [ ] GoofSpiel
+  - [ ] Liar's Dice
+  - [ ] Goofspiel
   - [ ] Files implemented for all games
-        - [x] **buffer.py:** Stores player decisions and computes advantages using Generalized Advantage Estimation (GAE).
-        
-          $$A_t = r_t + V_{t+1} - V_t + \lambda A_{t+1}$$
-        
-          Populates `advantage` and `return_`.
-        
-        - [x] **environment.py:** Simulates self-play, handles chance events and samples actions from the policy.
-        
-          $$a_t \sim \pi_\theta(\cdot \mid I_t)$$
-        
-          Populates `encoded`, `action_index`, `old_logits` and `value`.
-        
-        - [ ] **encoder.py**
-        - [ ] **model.py**
-        - [ ] **ppo.py**
-        - [ ] **mmd.py**
-        - [ ] **evaluate.py**
-        - [ ] **config.py**
-        - [ ] **train.py**
+    - [x] **buffer.py:** Stores player decisions and computes advantages using Generalized Advantage Estimation (GAE).
+
+      $$A_t = r_t + V_{t+1} - V_t + \lambda A_{t+1}$$
+
+      Populates `advantage` and `return_`.
+
+    - [x] **environment.py:** Simulates self-play, handles chance events and samples actions from the policy.
+
+      $$a_t \sim \pi_\theta(\cdot \mid I_t)$$
+
+      Populates `encoded`, `action_index`, `old_logits` and `value`.
+
+    - [ ] **encoder.py**
+    - [ ] **model.py**
+    - [ ] **ppo.py**
+    - [ ] **mmd.py**
+    - [ ] **evaluate.py**
+    - [ ] **config.py**
+    - [ ] **train.py**
 - [ ] Compare PPO and MMD across different games
 - [ ] Evaluate exploitability, convergence and learning stability
 - [ ] Identify potential weaknesses of MMD that could motivate a novel research contribution
