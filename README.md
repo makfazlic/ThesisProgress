@@ -96,11 +96,8 @@ Experimentation: How does the choice and adaptation of the magnet policy affect 
   - [ ] Liar's Dice
   - [ ] GoofSpiel
     - **buffer.py:** Stores player decisions and computes advantages using Generalized Advantage Estimation (GAE).
-    
       $$A_t = r_t + V_{t+1} - V_t + \lambda A_{t+1}$$
-    
       Populates `advantage` with the estimated advantage and `return_` with the final payoff.
-    
     - **environment.py:** Simulates one complete self-play game, handles chance events and samples actions from the policy.
     
       $$a_t \sim \pi_\theta(\cdot \mid I_t) = \operatorname{softmax}(z_t)$$
