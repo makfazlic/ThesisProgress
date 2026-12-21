@@ -9,15 +9,15 @@
 - [x] Verbal Agreement with Internal Professor
 - [x] Green Light from ETHZ Studiensekretariat INFK
 ## August
-
+TODO
 ## September
-
+TODO
 ## October
-
+TODO
 ## November
-
+TODO
 ## December
-
+TODO
 ### Weekly meeting 02/12/2026 - 09/12/2026
 > [!Note]
 > Our belief of which cards they have should be, to an extent, conditioned on how good they play (Their strategy / Oponent modeling).
