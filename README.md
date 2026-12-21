@@ -92,22 +92,20 @@ Experimentation: How does the choice and adaptation of the magnet policy affect 
   - [ ] Study Configurable Mirror Descent (ICML 2024)
   - [ ] Investigate how to learn ρ instead of using a uniform distribution
 - [ ] Extend the experimental framework to other games using OpenSpiel
+> **buffer.py:** Stores player decisions and computes advantages using GAE.
+>
+> $$A_t = r_t + V_{t+1} - V_t + \lambda A_{t+1}$$
+>
+> Populates `advantage` and `return_`.
+>
+> **environment.py:** Simulates self-play and samples actions from the policy.
+>
+> $$a_t \sim \pi_\theta(\cdot \mid I_t)$$
+>
+> Populates `encoded`, `action_index`, `old_logits` and `value`.
   - [ ] Leduc Poker
   - [ ] Liar's Dice
   - [ ] GoofSpiel
-  
-  > **buffer.py:** Stores player decisions and computes advantages using GAE.
-  >
-  > $$A_t = r_t + V_{t+1} - V_t + \lambda A_{t+1}$$
-  >
-  > Populates `advantage` and `return_`.
-  >
-  > **environment.py:** Simulates self-play and samples actions from the policy.
-  >
-  > $$a_t \sim \pi_\theta(\cdot \mid I_t)$$
-  >
-  > Populates `encoded`, `action_index`, `old_logits` and `value`.
-  
 - [ ] Compare PPO and MMD across different games
 - [ ] Evaluate exploitability, convergence and learning stability
 - [ ] Identify potential weaknesses of MMD that could motivate a novel research contribution
