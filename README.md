@@ -128,17 +128,17 @@ Experimentation: How does the choice and adaptation of the magnet policy affect 
        
     - **mmd.py** implements Magnetic Mirror Descent (MMD) inspired PPO, replacing entropy regularization with a uniform magnet KL penalty and adding a behavior KL penalty.
 
-    $$L = L_{\mathrm{clip}} + c_v(V_t-G_t)^2 + \alpha D_{KL}(\pi_\theta\|\rho) + \beta D_{KL}(\pi_\theta\|\pi_{\mathrm{old}})$$
+      $$L = L_{\mathrm{clip}} + c_v(V_t-G_t)^2 + \alpha D_{KL}(\pi_\theta\|\rho) + \beta D_{KL}(\pi_\theta\|\pi_{\mathrm{old}})$$
 
-    $$D_{KL}(\pi_\theta\|U) = \log|\mathcal{A}| - H(\pi_\theta)$$
+      $$D_{KL}(\pi_\theta\|U) = \log|\mathcal{A}| - H(\pi_\theta)$$
 
-    The uniform magnet encourages exploration, while the behavior KL penalizes excessive policy changes. Reuses PPO's optimization mechanics and returns additional regularization metrics.
+      The uniform magnet encourages exploration, while the behavior KL penalizes excessive policy changes. Reuses PPO's optimization mechanics and returns additional regularization metrics.
 
     - **evaluate.py** evaluates the learned policy by recursively traversing the complete game tree, enumerating unique information sets and constructing a tabular policy from the neural network.
 
-    $$\mathrm{Exploitability}(\pi) = \frac{1}{2}\left[\max_{\pi_1'}u_1(\pi_1',\pi_2) + \max_{\pi_2'}u_2(\pi_1,\pi_2')\right]$$
+      $$\mathrm{Exploitability}(\pi) = \frac{1}{2}\left[\max_{\pi_1'}u_1(\pi_1',\pi_2) + \max_{\pi_2'}u_2(\pi_1,\pi_2')\right]$$
 
-    Uses OpenSpiel to compute exact exploitability and expected payoff against a random opponent. Returns exploitability, average policy entropy and chips or reward against random.
+      Uses OpenSpiel to compute exact exploitability and expected payoff against a random opponent. Returns exploitability, average policy entropy and chips or reward against random.
 
 - [ ] Compare PPO and MMD across different games
 - [ ] Evaluate exploitability, convergence and learning stability
