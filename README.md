@@ -139,6 +139,7 @@ Experimentation: How does the choice and adaptation of the magnet policy affect 
     $$\mathrm{Exploitability}(\pi) = \frac{1}{2}\left[\max_{\pi_1'}u_1(\pi_1',\pi_2) + \max_{\pi_2'}u_2(\pi_1,\pi_2')\right]$$
 
     Uses OpenSpiel to compute exact exploitability and expected payoff against a random opponent. Returns exploitability, average policy entropy and chips or reward against random.
+
 - [ ] Compare PPO and MMD across different games
 - [ ] Evaluate exploitability, convergence and learning stability
 - [ ] Identify potential weaknesses of MMD that could motivate a novel research contribution
