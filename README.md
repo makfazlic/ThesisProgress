@@ -140,7 +140,7 @@ Experimentation: How does the choice and adaptation of the magnet policy affect 
 
       Uses OpenSpiel to compute exact exploitability and expected payoff against a random opponent. Returns exploitability, average policy entropy and chips or reward against random.
 
-      - **config.py** defines the training configuration, including the total number of games, games per update, evaluation frequency, GAE parameter and PPO hyperparameters.
+    - **config.py** defines the training configuration, including the total number of games, games per update, evaluation frequency, GAE parameter and PPO hyperparameters.
 
       Both PPO and MMD share the same base configuration to ensure consistent experimental settings.
 
