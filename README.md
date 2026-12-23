@@ -80,6 +80,9 @@ Potential research question: How does increasing game complexity and hidden-stat
 > MMD: stronger later performance and better retention of playing strength.
 
 ### Weekly meeting 17/12/2026 - 24/12/2026
+> [!Note]
+> YGO-BENCH Changes: Master rule one, Deck shuffling.
+
 Experimentation: How does the choice and adaptation of the magnet policy affect learning efficiency, stability and exploitability in imperfect-information games?
 
 - [ ] Analyze action probability distributions across all PPO and MMD checkpoints
