@@ -167,9 +167,31 @@ Experimentation: How does the choice and adaptation of the magnet policy affect 
   <img width="2596" height="1430" alt="image" src="https://github.com/user-attachments/assets/e0237ddc-858d-4f54-ab97-14693dde97e5" />
 
 - [x] Identify strengths and weakneses of MMD that could motivate a novel research contribution
-  PPO and MMD Magnet are same because
+      
+  PPO and MMD Magnet produce identical gradients because the uniform magnet KL penalty is equivalent to entropy regularization up to a constant.
 
   $$D_{\mathrm{KL}}(\pi \| U) = \log |\mathcal{A}| - H(\pi)$$
+  
+  **PPO objective**
+  
+  $$L_{\mathrm{PPO}} = L_{\mathrm{clip}} + c_v(V_t-G_t)^2 - c_eH(\pi)$$
+  
+  **MMD-inspired PPO objective**
+  
+  $$L_{\mathrm{MMD}} = L_{\mathrm{clip}} + c_v(V_t-G_t)^2 + \alpha D_{\mathrm{KL}}(\pi \| \rho) + \beta D_{\mathrm{KL}}(\pi \| \pi_{\mathrm{old}})$$
+  
+  **Experimental hyperparameters**
+  
+  | Algorithm | Entropy $c_e$ | Magnet $\alpha$ | Behavior KL $\beta$ | Clip $\epsilon$ |
+  |---|---:|---:|---:|---:|
+  | PPO | 0.01 | 0 | 0 | 0.2 |
+  | PPO without entropy | 0 | 0 | 0 | 0.2 |
+  | MMD Magnet | 0 | 0.01 | 0 | 0.2 |
+  | MMD Magnet + KL | 0 | 0.01 | 0.1 | 0.2 |
+  
+  - **Leduc Poker, Liar's Dice, GoofSpiel:** All four configurations, 500,000 games each.
+  - **Yu-Gi-Oh:** PPO and MMD Magnet + KL, 2,000 duels each.
+  - **Shared:** Learning rate 0.0003, $c_v=0.5$, $\lambda=0.95$, 4 epochs, minibatch size 64, seed 42.
 
 
 
