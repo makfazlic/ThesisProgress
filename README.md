@@ -210,6 +210,10 @@ Experimentation: How does the choice and adaptation of the magnet policy affect 
 - [ ] Investigate Behaviour KL and its relationship with L clip. Are they similar?
 - [ ] Investigate $$max_{pi, rho} E[r] st pi*(rho*) \approx \pi_h$$
 - [ ] Run multiple seed experiments with different magnets
+- [ ] Goofspiel — 4, 5, 6, 7, 8 cards
+- [ ] Liar’s Dice — 1, 2, 3 dice per player
+- [ ] Leduc Poker — standard configuration
+- [ ] Yugioh — Yugi-Kaiba format, identical decks, self-play
 
 
 
