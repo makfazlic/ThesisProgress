@@ -85,10 +85,10 @@ Potential research question: How does increasing game complexity and hidden-stat
 
 Experimentation: How does the choice and adaptation of the magnet policy affect learning efficiency, stability and exploitability in imperfect-information games?
 
-- [ ] Analyze action probability distributions across all PPO and MMD checkpoints
-  - [ ] Compare policies on identical game states
-  - [ ] Analyze entropy, KL divergence and action preferences
-  - [ ] Investigate changes in policy and playing style throughout training
+- [x] Analyze action probability distributions across all PPO and MMD checkpoints
+  - [x] Compare policies on identical game states
+  - [x] Analyze entropy, KL divergence and action preferences
+  - [x] Investigate changes in policy and playing style throughout training
 - [ ] Repeat experiments with multiple random seeds
 <!-- 
 - [ ] Research adaptive and learnable magnet policies (ρ)
