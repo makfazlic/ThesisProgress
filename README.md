@@ -169,6 +169,15 @@ Experimentation: How does the choice and adaptation of the magnet policy affect 
   <img width="2596" height="1430" alt="image" src="https://github.com/user-attachments/assets/e0237ddc-858d-4f54-ab97-14693dde97e5" />
 
 - [x] Identify strengths and weakneses of MMD that could motivate a novel research contribution
+  
+  - PPO and MMD Magnet: Identical results because they have the same gradients.
+  - PPO without entropy: Better against random opponents but easier to exploit.
+  - MMD + KL: Smaller policy changes (14–49% reduction), making learning more conservative.
+  - Leduc Poker: PPO and MMD + KL performed similarly in exploitability.
+  - Liar’s Dice: MMD + KL achieved the lowest late-training exploitability.
+  - GoofSpiel: All models became more exploitable despite beating random opponents.
+  - Yu-Gi-Oh: MMD + KL learned faster against random and finished with a 100% win rate versus PPO’s 90%.
+  - Limitation: Only one random seed was tested, so the results are preliminary.
       
   PPO and MMD Magnet produce identical gradients because the uniform magnet KL penalty is equivalent to entropy regularization up to a constant.
 
