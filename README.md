@@ -206,6 +206,12 @@ Experimentation: How does the choice and adaptation of the magnet policy affect 
   - **Yu-Gi-Oh:** PPO and MMD Magnet + KL, 2,000 duels each.
   - **Shared:** Learning rate 0.0003, $c_v=0.5$, $\lambda=0.95$, 4 epochs, minibatch size 64, seed 42.
 
+### Weekly meeting 24/12/2026 - 31/12/2026
+- [ ] Investigate Behaviour KL and its relationship with L clip. Are they similar?
+- [ ] Investigate $$max_{pi, rho} E[r] st pi*(rho*) \approx \pi_h$$
+- [ ] Run multiple seed experiments with different magnets
+
+
 
 
 
