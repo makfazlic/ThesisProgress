@@ -176,7 +176,7 @@ Experimentation: How does the choice and adaptation of the magnet policy affect 
   
   $$L_{\mathrm{PPO}} = L_{\mathrm{clip}} + c_v(V_t-G_t)^2 - c_eH(\pi)$$
   
-  **MMD-inspired PPO objective**
+  **MMD PPO objective**
   
   $$L_{\mathrm{MMD}} = L_{\mathrm{clip}} + c_v(V_t-G_t)^2 + \alpha D_{\mathrm{KL}}(\pi \| \rho) + \beta D_{\mathrm{KL}}(\pi \| \pi_{\mathrm{old}})$$
   
