@@ -173,6 +173,8 @@ Experimentation: How does the choice and adaptation of the magnet policy affect 
   PPO and MMD Magnet produce identical gradients because the uniform magnet KL penalty is equivalent to entropy regularization up to a constant.
 
   $$D_{\mathrm{KL}}(\pi \| U) = \log |\mathcal{A}| - H(\pi)$$
+
+  $$D_{\mathrm{KL}}(\pi\|U)=\sum_a\pi(a)\log\frac{\pi(a)}{1/|\mathcal{A}|}=\sum_a\pi(a)\log\pi(a)+\log|\mathcal{A}|\sum_a\pi(a)=\log|\mathcal{A}|-H(\pi)\implies\nabla_\theta L_{\mathrm{MMD}}=\nabla_\theta L_{\mathrm{PPO}}$$
   
   **PPO objective**
   
