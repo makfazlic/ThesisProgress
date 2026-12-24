@@ -150,7 +150,8 @@ Experimentation: How does the choice and adaptation of the magnet policy affect 
 - [ ] Compare PPO and MMD across different games
   <img width="2596" height="1430" alt="image" src="https://github.com/user-attachments/assets/dac975a1-9638-4dec-b71f-3a56f071aa2e" />
   <img width="2596" height="1430" alt="image" src="https://github.com/user-attachments/assets/9a8280cd-8ef4-47ae-8cc9-538e91134809" />
-  
+  <img width="2596" height="1430" alt="image" src="https://github.com/user-attachments/assets/16afc7c2-9ab7-42e0-a53a-e6d63c8a52b1" />
+
 
 
 
