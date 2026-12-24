@@ -147,13 +147,25 @@ Experimentation: How does the choice and adaptation of the magnet policy affect 
 
       Both PPO and MMD share the same base configuration to ensure consistent experimental settings.
 
-- [ ] Compare PPO and MMD across different games
+- [x] Compare PPO and MMD across different games
   <img width="2596" height="1430" alt="image" src="https://github.com/user-attachments/assets/dac975a1-9638-4dec-b71f-3a56f071aa2e" />
   <img width="2596" height="1430" alt="image" src="https://github.com/user-attachments/assets/9a8280cd-8ef4-47ae-8cc9-538e91134809" />
   <img width="2596" height="1430" alt="image" src="https://github.com/user-attachments/assets/16afc7c2-9ab7-42e0-a53a-e6d63c8a52b1" />
   <img width="2596" height="1430" alt="image" src="https://github.com/user-attachments/assets/f093249b-8c75-4391-8583-65b544523f0a" />
 
-- [ ] Evaluate exploitability, convergence and learning stability
+- [x] Evaluate exploitability, convergence and learning stability
+  <img width="2596" height="1430" alt="image" src="https://github.com/user-attachments/assets/e760d75e-c81e-4eff-a4e9-2ab715458cbc" />
+  <img width="2596" height="1430" alt="image" src="https://github.com/user-attachments/assets/1024de1c-9a71-45d3-98ef-fff62140a64b" />
+  <img width="2596" height="1430" alt="image" src="https://github.com/user-attachments/assets/4a8c7850-031f-458a-ab58-98812804e3dc" />
+  <img width="2596" height="1430" alt="image" src="https://github.com/user-attachments/assets/715acca9-974f-4a76-9a12-6aedd09c967f" />
+  <img width="2596" height="1430" alt="image" src="https://github.com/user-attachments/assets/2578ade6-de4c-40ff-8f8c-a5c56a7c5617" />
+  <img width="2596" height="1430" alt="image" src="https://github.com/user-attachments/assets/97150fa8-282c-4bca-8bce-e345d76f23d9" />
+  <img width="2596" height="1430" alt="image" src="https://github.com/user-attachments/assets/80535172-158b-4ed2-ae2f-5181a738d06c" />
+  <img width="2596" height="1430" alt="image" src="https://github.com/user-attachments/assets/5bfb2e85-8e66-4855-96b4-81bd00648468" />
+  <img width="2596" height="1430" alt="image" src="https://github.com/user-attachments/assets/9ccce3d1-79a8-4461-81f5-f591bf6e18fc" />
+  <img width="2596" height="1430" alt="image" src="https://github.com/user-attachments/assets/33836d2e-dc22-47b9-8128-d8de342b108a" />
+  <img width="2596" height="1430" alt="image" src="https://github.com/user-attachments/assets/e0237ddc-858d-4f54-ab97-14693dde97e5" />
+
 - [ ] Identify potential weaknesses of MMD that could motivate a novel research contribution
 
 
