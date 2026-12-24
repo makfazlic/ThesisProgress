@@ -94,11 +94,11 @@ Experimentation: How does the choice and adaptation of the magnet policy affect 
   - [ ] Study moving magnets in the original MMD paper (Appendix H.5)
   - [ ] Study Configurable Mirror Descent (ICML 2024)
   - [ ] Investigate how to learn ρ instead of using a uniform distribution
-- [ ] Extend the experimental framework to other games using OpenSpiel
-  - [ ] Leduc Poker
-  - [ ] Liar's Dice
-  - [ ] Goofspiel
-  - [ ] Files implemented for all games
+- [x] Extend the experimental framework to other games using OpenSpiel
+  - [x] Leduc Poker
+  - [x] Liar's Dice
+  - [x] Goofspiel
+  - [x] Files implemented for all games
     - **buffer.py** stores player decisions and computes advantages using Generalized Advantage Estimation (GAE).
       
       $$A_t = r_t + V_{t+1} - V_t + \lambda A_{t+1}$$
@@ -166,6 +166,11 @@ Experimentation: How does the choice and adaptation of the magnet policy affect 
   <img width="2596" height="1430" alt="image" src="https://github.com/user-attachments/assets/33836d2e-dc22-47b9-8128-d8de342b108a" />
   <img width="2596" height="1430" alt="image" src="https://github.com/user-attachments/assets/e0237ddc-858d-4f54-ab97-14693dde97e5" />
 
-- [ ] Identify potential weaknesses of MMD that could motivate a novel research contribution
+- [x] Identify strengths and weakneses of MMD that could motivate a novel research contribution
+  PPO and MMD Magnet are same because
+
+  $$D_{\mathrm{KL}}(\pi \| U) = \log |\mathcal{A}| - H(\pi)$$
+
+
 
 
