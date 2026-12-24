@@ -90,10 +90,12 @@ Experimentation: How does the choice and adaptation of the magnet policy affect 
   - [ ] Analyze entropy, KL divergence and action preferences
   - [ ] Investigate changes in policy and playing style throughout training
 - [ ] Repeat experiments with multiple random seeds
+<!-- 
 - [ ] Research adaptive and learnable magnet policies (ρ)
   - [ ] Study moving magnets in the original MMD paper (Appendix H.5)
   - [ ] Study Configurable Mirror Descent (ICML 2024)
   - [ ] Investigate how to learn ρ instead of using a uniform distribution
+-->
 - [x] Extend the experimental framework to other games using OpenSpiel
   - [x] Leduc Poker
   - [x] Liar's Dice
